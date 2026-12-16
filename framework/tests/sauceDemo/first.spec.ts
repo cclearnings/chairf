@@ -45,12 +45,9 @@ let total = 0;
 
     })
 
-    
     test("", {tag:"@smoke"}, async({page})=>{
-        
 
     })
-
 
 
 })
